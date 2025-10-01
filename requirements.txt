@@ -1,0 +1,13 @@
+pandas
+streamlit
+Faker
+Prophet
+Plotly
+Scikit-learn
+fpdf
+langchain
+faiss-cpu
+langchain-community
+langchain_experimental
+huggingface-hub
+SQLAlchemy
